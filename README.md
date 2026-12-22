@@ -4,7 +4,7 @@ This repository contains two custom ROS 2 packages for driving a simulated robot
 
 ## Packages
 
-- [`assignment_package_py`](assignment_package_py/README.md) — Python nodes (`safe_drive`, `drive_terminal`) for safety filtering, terminal velocity input, and runtime services.
+- [`assignment_package_py`] — Python nodes (`safe_drive`, `drive_terminal`) for safety filtering, terminal velocity input, and runtime services.
 - [`assignment_interfaces`](assignment_interfaces/README.md) — Custom message (`ObstacleInfo`) and service (`SetSafetyThreshold`, `GetAverageVelocity`) definitions.
 
 ## Quick Start
