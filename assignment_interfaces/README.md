@@ -8,6 +8,7 @@ Contains a custom ROS 2 message providing information about the closest obstacle
 
 `msg/ObstacleInfo.msg`:
     ```
+
     float32 distance
     string direction
     float32 threshold
@@ -17,6 +18,7 @@ Contains a custom ROS 2 message providing information about the closest obstacle
 
 `srv/SetSafetyThreshold.srv`:
     ```
+
     float32 threshold
     ---
     bool success
@@ -25,6 +27,7 @@ Contains a custom ROS 2 message providing information about the closest obstacle
 
 `srv/GetAverageVelocity.srv`:
     ```
+    
     ---
     float32 average_linear_velocity
     float32 average_angular_velocity
