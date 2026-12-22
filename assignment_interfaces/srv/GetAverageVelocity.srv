@@ -1,0 +1,4 @@
+---
+float32 average_linear_velocity
+float32 average_angular_velocity
+uint8 sample_count
