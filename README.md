@@ -27,3 +27,5 @@ Requires an external ROS 2 simulation (not included in this repository), possibl
 4. Start the interactive terminal driver (in a new sourced terminal) that will be the terminal the user will interact with:
     ```bash
     ros2 run assignment_package_py drive_terminal
+
+The overall architecture produces by `rqt_graph` is: ![architecture diagram](/root/architecture.png)
