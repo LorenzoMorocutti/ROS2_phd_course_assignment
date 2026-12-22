@@ -14,13 +14,16 @@ Requires an external ROS 2 simulation (not included in this repository), possibl
 1. Build and source your workspace:
    ```bash
    colcon build
-   source install/setup.bash
+   source install/local_setup.bash
 
 2. Start the simulation environment:
-```ros2 launch bme_gazebo_sensors spawn_robot.launch.py
+    ```bash
+    ros2 launch bme_gazebo_sensors spawn_robot.launch.py
 
 3. Start the safety node (in a new sourced terminal):
-```ros2 run assignment_package_py safe_drive
+    ```bash
+    ros2 run assignment_package_py safe_drive
 
-4. Start the interactive terminal driver (in a new sourced terminal):
-```ros2 run assignment_package_py drive_terminal
+4. Start the interactive terminal driver (in a new sourced terminal) that will be the terminal the user will interact with:
+    ```bash
+    ros2 run assignment_package_py drive_terminal
