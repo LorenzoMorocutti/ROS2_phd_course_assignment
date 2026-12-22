@@ -6,7 +6,7 @@ Contains a custom ROS 2 message providing information about the closest obstacle
 
 ### Message
 
-`msg/ObstacleInfo.msg`
+`msg/ObstacleInfo.msg`:
     ```bash
 
     float32 distance
@@ -16,16 +16,16 @@ Contains a custom ROS 2 message providing information about the closest obstacle
 
 ### Services
 
-`srv/SetSafetyThreshold.srv`
+`srv/SetSafetyThreshold.srv`:
     ```bash
-    
+
     float32 threshold
     ---
     bool success
     string message
 
 
-`srv/GetAverageVelocity.srv`
+`srv/GetAverageVelocity.srv`:
     ```bash
 
     ---
